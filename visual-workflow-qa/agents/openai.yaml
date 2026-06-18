@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Workflow QA"
+  short_description: "Browser-based visual debugging workflows"
+  default_prompt: "Use $visual-workflow-qa to inspect a website workflow, capture browser evidence, and debug visual or interaction issues."
